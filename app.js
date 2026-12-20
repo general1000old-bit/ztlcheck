@@ -6,35 +6,35 @@
 // ---------- extra texts: banner, road alerts, parking ----------
 var EXTRA = {
   en: { youHere: "You are here", locate: "Show where I am", freeHere: "Nothing restricted here for your vehicle.", outside: "Outside the city zones.", night: "night", bounds: "Zone borders and camera gates: official open data of Roma Servizi per la Mobilità (CC BY).", subA: "Fine: from 83 €", subB: "Alerts: 2 € a month", soon: "Coming soon", subShow: "Preview the subscription banner",
-    drive: "Alerts on the road", demo: "Test drive", coffee: "Free and ad-free. Like it? Buy me a coffee", gpsNo: "Location is off. Allow location for this site in your browser settings, or try the test drive.",
+    drive: "Alerts on the road", demo: "Test drive", coffeeQ: "Free and ad-free. Like it?", coffee: "Buy me a coffee", gpsNo: "Location is off. Allow location for this site in your browser settings, or try the test drive.",
     alarmNo: "{z} ahead in {d} m. Closed for you: do not enter.", alarmOk: "{z} ahead in {d} m. Open for you now.", alarmPermit: "{z} ahead in {d} m. Open with your permit.", alarmIn: "You are inside {z}. It is closed for you.",
     parkT: "Park outside the zone", parkLine: "Nearest edge of {z}: {d} m, about {m} min on foot.", parkHint: "Leave the car just outside and walk in. Check the parking signs." },
   it: { youHere: "Sei qui", locate: "Mostra dove sono", freeHere: "Qui nessun divieto per il tuo veicolo.", outside: "Fuori dalle zone della città.", night: "notte", bounds: "Confini delle zone e varchi: open data ufficiali di Roma Servizi per la Mobilità (CC BY).", subA: "Multa: da 83 €", subB: "Avvisi: 2 € al mese", soon: "In arrivo", subShow: "Anteprima del banner abbonamento",
-    drive: "Avvisi in viaggio", demo: "Giro di prova", coffee: "Gratis e senza pubblicità. Ti piace? Offrimi un caffè", gpsNo: "La posizione è disattivata. Consenti la posizione a questo sito nelle impostazioni del browser, oppure prova il giro di prova.",
+    drive: "Avvisi in viaggio", demo: "Giro di prova", coffeeQ: "Gratis e senza pubblicità. Ti piace?", coffee: "Offrimi un caffè", gpsNo: "La posizione è disattivata. Consenti la posizione a questo sito nelle impostazioni del browser, oppure prova il giro di prova.",
     alarmNo: "{z} tra {d} m. Chiusa per te: non entrare.", alarmOk: "{z} tra {d} m. Ora è aperta per te.", alarmPermit: "{z} tra {d} m. Aperta con il tuo permesso.", alarmIn: "Sei dentro {z}. Per te è chiusa.",
     parkT: "Parcheggia fuori", parkLine: "Il confine più vicino di {z}: {d} m, circa {m} min a piedi.", parkHint: "Lascia l'auto appena fuori e prosegui a piedi. Controlla i cartelli di sosta." },
   ru: { youHere: "Ты здесь", locate: "Показать, где я", freeHere: "Здесь для твоей машины ограничений нет.", outside: "Вне городских зон.", night: "ночь", bounds: "Границы зон и камеры: официальные открытые данные Roma Servizi per la Mobilità (CC BY).", subA: "Штраф: от 83 €", subB: "Предупреждения: 2 € в месяц", soon: "Скоро", subShow: "Показать баннер подписки",
-    drive: "Предупреждать в пути", demo: "Пробная поездка", coffee: "Бесплатно и без рекламы. Нравится? Угости кофе", gpsNo: "Геолокация выключена. Разреши доступ к местоположению для этого сайта в настройках браузера или попробуй тестовую поездку.",
+    drive: "Предупреждать в пути", demo: "Пробная поездка", coffeeQ: "Бесплатно и без рекламы. Нравится?", coffee: "Угости кофе", gpsNo: "Геолокация выключена. Разреши доступ к местоположению для этого сайта в настройках браузера или попробуй тестовую поездку.",
     alarmNo: "Впереди {z}, {d} м. Тебе закрыто: не въезжай.", alarmOk: "Впереди {z}, {d} м. Сейчас тебе открыто.", alarmPermit: "Впереди {z}, {d} м. Открыто по твоему пропуску.", alarmIn: "Ты внутри зоны {z}. Она для тебя закрыта.",
     parkT: "Оставь машину снаружи", parkLine: "Ближайшая граница зоны {z}: {d} м, примерно {m} мин пешком.", parkHint: "Встань сразу за границей и дойди пешком. Смотри на знаки парковки." },
   uk: { youHere: "Ти тут", locate: "Показати, де я", freeHere: "Тут для твого авто обмежень немає.", outside: "Поза міськими зонами.", night: "ніч", bounds: "Межі зон і камери: офіційні відкриті дані Roma Servizi per la Mobilità (CC BY).", subA: "Штраф: від 83 €", subB: "Попередження: 2 € на місяць", soon: "Незабаром", subShow: "Показати банер підписки",
-    drive: "Попереджати в дорозі", demo: "Пробна поїздка", coffee: "Безкоштовно і без реклами. Подобається? Пригости кавою", gpsNo: "Геолокацію вимкнено. Дозволь доступ до місцезнаходження для цього сайту в налаштуваннях браузера або спробуй тестову поїздку.",
+    drive: "Попереджати в дорозі", demo: "Пробна поїздка", coffeeQ: "Безкоштовно і без реклами. Подобається?", coffee: "Пригости кавою", gpsNo: "Геолокацію вимкнено. Дозволь доступ до місцезнаходження для цього сайту в налаштуваннях браузера або спробуй тестову поїздку.",
     alarmNo: "Попереду {z}, {d} м. Тобі закрито: не в'їжджай.", alarmOk: "Попереду {z}, {d} м. Зараз тобі відкрито.", alarmPermit: "Попереду {z}, {d} м. Відкрито за твоєю перепусткою.", alarmIn: "Ти всередині зони {z}. Вона для тебе закрита.",
     parkT: "Залиш машину зовні", parkLine: "Найближча межа зони {z}: {d} м, приблизно {m} хв пішки.", parkHint: "Стань одразу за межею і дійди пішки. Дивись на знаки паркування." },
   es: { youHere: "Estás aquí", locate: "Mostrar dónde estoy", freeHere: "Aquí no hay restricciones para tu vehículo.", outside: "Fuera de las zonas de la ciudad.", night: "noche", bounds: "Límites de las zonas y cámaras: datos abiertos oficiales de Roma Servizi per la Mobilità (CC BY).", subA: "Multa: desde 83 €", subB: "Avisos: 2 € al mes", soon: "Próximamente", subShow: "Ver el banner de suscripción",
-    drive: "Avisos en ruta", demo: "Viaje de prueba", coffee: "Gratis y sin anuncios. ¿Te gusta? Invítame a un café", gpsNo: "La ubicación está desactivada. Permite la ubicación para este sitio en los ajustes del navegador o prueba el recorrido de prueba.",
+    drive: "Avisos en ruta", demo: "Viaje de prueba", coffeeQ: "Gratis y sin anuncios. ¿Te gusta?", coffee: "Invítame a un café", gpsNo: "La ubicación está desactivada. Permite la ubicación para este sitio en los ajustes del navegador o prueba el recorrido de prueba.",
     alarmNo: "{z} a {d} m. Cerrada para ti: no entres.", alarmOk: "{z} a {d} m. Ahora está abierta para ti.", alarmPermit: "{z} a {d} m. Abierta con tu permiso.", alarmIn: "Estás dentro de {z}. Está cerrada para ti.",
     parkT: "Aparca fuera", parkLine: "Borde más cercano de {z}: {d} m, unos {m} min a pie.", parkHint: "Deja el coche justo fuera y entra a pie. Mira las señales de aparcamiento." },
   fr: { youHere: "Vous êtes ici", locate: "Afficher ma position", freeHere: "Aucune restriction ici pour votre véhicule.", outside: "Hors des zones de la ville.", night: "nuit", bounds: "Limites des zones et caméras : données ouvertes officielles de Roma Servizi per la Mobilità (CC BY).", subA: "Amende : dès 83 €", subB: "Alertes : 2 € par mois", soon: "Bientôt", subShow: "Aperçu de la bannière d'abonnement",
-    drive: "Alertes en route", demo: "Trajet d'essai", coffee: "Gratuit et sans pub. Ça vous plaît ? Offrez-moi un café", gpsNo: "La localisation est désactivée. Autorisez-la pour ce site dans les réglages du navigateur, ou essayez le trajet d’essai.",
+    drive: "Alertes en route", demo: "Trajet d'essai", coffeeQ: "Gratuit et sans pub. Ça vous plaît ?", coffee: "Offrez-moi un café", gpsNo: "La localisation est désactivée. Autorisez-la pour ce site dans les réglages du navigateur, ou essayez le trajet d’essai.",
     alarmNo: "{z} dans {d} m. Fermée pour vous : n'entrez pas.", alarmOk: "{z} dans {d} m. Ouverte pour vous maintenant.", alarmPermit: "{z} dans {d} m. Ouverte avec votre permis.", alarmIn: "Vous êtes dans {z}. Elle est fermée pour vous.",
     parkT: "Garez-vous à l'extérieur", parkLine: "Limite la plus proche de {z} : {d} m, environ {m} min à pied.", parkHint: "Laissez la voiture juste à l'extérieur et continuez à pied. Vérifiez les panneaux de stationnement." },
   de: { youHere: "Sie sind hier", locate: "Meinen Standort zeigen", freeHere: "Hier keine Einschränkung für Ihr Fahrzeug.", outside: "Außerhalb der Stadtzonen.", night: "Nacht", bounds: "Zonengrenzen und Kameras: offizielle Open Data von Roma Servizi per la Mobilità (CC BY).", subA: "Bußgeld: ab 83 €", subB: "Warnungen: 2 € im Monat", soon: "Demnächst", subShow: "Abo-Banner anzeigen",
-    drive: "Warnungen unterwegs", demo: "Testfahrt", coffee: "Kostenlos und werbefrei. Gefällt es Ihnen? Spendieren Sie mir einen Kaffee", gpsNo: "Standort ist aus. Erlauben Sie den Standort für diese Seite in den Browser-Einstellungen oder testen Sie die Probefahrt.",
+    drive: "Warnungen unterwegs", demo: "Testfahrt", coffeeQ: "Kostenlos und werbefrei. Gefällt es Ihnen?", coffee: "Spendieren Sie mir einen Kaffee", gpsNo: "Standort ist aus. Erlauben Sie den Standort für diese Seite in den Browser-Einstellungen oder testen Sie die Probefahrt.",
     alarmNo: "{z} in {d} m. Für Sie gesperrt: nicht einfahren.", alarmOk: "{z} in {d} m. Jetzt für Sie offen.", alarmPermit: "{z} in {d} m. Offen mit Ihrer Genehmigung.", alarmIn: "Sie sind in {z}. Die Zone ist für Sie gesperrt.",
     parkT: "Draußen parken", parkLine: "Nächster Rand von {z}: {d} m, etwa {m} Min. zu Fuß.", parkHint: "Parken Sie knapp außerhalb und gehen Sie zu Fuß weiter. Achten Sie auf die Parkschilder." },
   zh: { youHere: "你在这里", locate: "显示我的位置", freeHere: "此处对你的车辆没有限制。", outside: "不在城市限行区内。", night: "夜间", bounds: "区域边界和摄像头：罗马交通服务公司（Roma Servizi per la Mobilità）官方开放数据（CC BY）。", subA: "罚款：83 欧元起", subB: "提醒：每月 2 欧元", soon: "即将推出", subShow: "预览订阅横幅",
-    drive: "行驶中提醒", demo: "模拟行驶", coffee: "免费且无广告。喜欢吗？请我喝杯咖啡", gpsNo: "定位已关闭。请在浏览器设置中允许本网站使用位置，或试试模拟驾驶。",
+    drive: "行驶中提醒", demo: "模拟行驶", coffeeQ: "免费且无广告。喜欢吗？", coffee: "请我喝杯咖啡", gpsNo: "定位已关闭。请在浏览器设置中允许本网站使用位置，或试试模拟驾驶。",
     alarmNo: "前方 {d} 米是 {z}。对你关闭：不要进入。", alarmOk: "前方 {d} 米是 {z}。现在对你开放。", alarmPermit: "前方 {d} 米是 {z}。凭你的通行证可进入。", alarmIn: "你在 {z} 内。该区域对你关闭。",
     parkT: "停在区外", parkLine: "{z} 最近的边界：{d} 米，步行约 {m} 分钟。", parkHint: "把车停在边界外，步行进入。请注意停车标志。" }
 };
@@ -300,7 +300,7 @@ function initMap() {
   // street and district names now come from the map tiles
   [["centro", 41.8985, 12.4795], ["tridente", 41.9072, 12.4797], ["trastevere", 41.8888, 12.4703], ["sanlorenzo", 41.8972, 12.5163], ["testaccio", 41.8797, 12.4756]].forEach(function (p) {
     L.marker([p[1], p[2]], { pane: "names", interactive: false, keyboard: false,
-      icon: L.divIcon({ className: "nm nm-zone", html: esc(ZBY[p[0]].name), iconSize: [120, 16] }) }).addTo(map);
+      icon: L.divIcon({ className: "nm nm-zone", html: "<span>" + esc(ZBY[p[0]].name) + "</span>", iconSize: [140, 20] }) }).addTo(map);
   });
   map.on("click", function (e) { pick(e.latlng.lat, e.latlng.lng); });
   var FullCtl = L.Control.extend({ options: { position: "topright" }, onAdd: function () {
@@ -311,6 +311,9 @@ function initMap() {
     var b = L.DomUtil.create("button", "fullbtn locbtn"); b.type = "button"; b.setAttribute("data-act", "locate"); b.innerHTML = IC.target;
     L.DomEvent.disableClickPropagation(b); return b; } });
   map.addControl(new LocCtl());
+  var BotCtl = L.Control.extend({ options: { position: "bottomright" }, onAdd: function () {
+    var b = document.getElementById("bot"); L.DomEvent.disableClickPropagation(b); return b; } });
+  map.addControl(new BotCtl());
   map.fitBounds([[41.868, 12.44], [41.925, 12.53]]);
   gatesShow();
 }
@@ -450,10 +453,10 @@ function render() {
   var rows = ZONES.map(function (z) { return { z: z, v: verdict(z, t), line: statusLine(z, t) }; })
     .sort(function (a, b) { return RANK[b.v] - RANK[a.v]; });
   var nClosed = rows.filter(function (r) { return r.v === "closed"; }).length;
-  var h = '<header class="top"><div class="brand"><span class="logo">ZTL Check</span><span class="tagl">' + esc(T("tag")) + "</span></div>" +
+  var h = '<header class="top"><span class="logo">ZTL Check</span>' +
     '<div class="tb"><button class="citybtn" data-act="citysheet" aria-label="' + esc(T("cityQ")) + ': Roma">' + IC.pin + "Roma</button>" +
     '<button class="ib" data-act="looktoggle" aria-label="' + esc(T("lookQ")) + ': ' + esc(state.look === "a" ? T("lookB") : T("lookA")) + '">' + (state.look === "a" ? IC.moon : IC.sun) + "</button>" +
-    '<button class="ib" data-act="settings" aria-label="' + esc(T("settings")) + '">' + IC.gear + "</button></div></header>" +
+    '<button class="ib" data-act="settings" aria-label="' + esc(T("settings")) + '">' + IC.gear + '</button></div><span class="tagl">' + esc(T("tag")) + "</span></header>" +
     '<button class="carchip" data-act="car"><span class="cic">' + IC[c.type] + "</span><span><b>" + esc(T("myCar")) + "</b><small>" + esc(carLabel()) + '</small></span><em>' + esc(T("change")) + "</em></button>" +
     '<div class="chips"><button class="chip' + (state.gps ? " on" : "") + '" data-act="gps" aria-pressed="' + !!state.gps + '">' + IC.nav + esc(T("drive")) + '</button>' +
     '<button class="chip" data-act="demo">' + IC.play + esc(T("demo")) + "</button></div>" +
@@ -473,7 +476,7 @@ function render() {
     '<h2 class="h2">' + esc(T("places")) + '</h2><p class="hint">' + esc(T("tapHint")) + '</p><div class="chips wrap">' +
     GEO.places.map(function (p, i) { return '<button class="chip" data-act="place" data-v="' + i + '">' + esc(p[0]) + "</button>"; }).join("") + "</div>" +
     '<p class="legend"><i class="lg lg-no"></i>' + esc(T("legendNo")) + '<i class="lg lg-ok"></i>' + esc(T("legendOk")) + '<i class="lg lg-fv"></i>' + esc(T("legendFv")) + "</p>" +
-    '<footer class="foot"><p>' + esc(T("source")) + '</p><a href="https://romamobilita.it/muoversi-a-roma/ztl-in-centro/" target="_blank" rel="noopener">' + esc(T("official")) + ' · romamobilita.it</a><p>' + esc(T("bounds")) + '</p><a class="coffee" href="https://ko-fi.com/facilait" target="_blank" rel="noopener">\u2615 ' + esc(T("coffee")) + "</a></footer>";
+    '<footer class="foot"><p>' + esc(T("source")) + '</p><a href="https://romamobilita.it/muoversi-a-roma/ztl-in-centro/" target="_blank" rel="noopener">' + esc(T("official")) + ' · romamobilita.it</a><p>' + esc(T("bounds")) + '</p><p class="cq">' + esc(T("coffeeQ")) + '</p><a class="coffee" href="https://ko-fi.com/facilait" target="_blank" rel="noopener">\u2615 ' + esc(T("coffee")) + "</a></footer>";
   var panel = document.getElementById("panel"), sc = panel.scrollTop;
   panel.innerHTML = h; panel.scrollTop = sc;
   document.getElementById("bot").setAttribute("aria-label", T("helper"));
