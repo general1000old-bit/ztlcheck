@@ -95,6 +95,12 @@ details summary{cursor:pointer;font-weight:700;color:var(--accent);font-size:14p
 .foot{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
 .foot p{margin:0}
 .foot a,.leaflet-container a{color:var(--accent)}
+/* map only mode and quick day/night switch */
+body.mapfull #panel{display:none}
+body.mapfull #map{flex:1 1 auto;height:100%;min-height:0}
+.fullbtn{width:44px;height:44px;border:0;border-radius:14px;background:var(--card);color:var(--ink);display:grid;place-items:center;box-shadow:0 2px 8px rgba(30,25,70,.2);cursor:pointer}
+.fullbtn svg{width:22px;height:22px}
+.tb .ib svg{width:20px;height:20px}
 /* map */
 .tiles{filter:saturate(.55) brightness(1.04) contrast(.92)}
 :root[data-look="b"] .tiles{filter:invert(1) hue-rotate(200deg) saturate(.35) brightness(.85) contrast(.9)}

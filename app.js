@@ -239,7 +239,11 @@ var IC = {
   warn: svg('<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/>'),
   car: svg('<path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3H4z"/><circle cx="8" cy="16" r="1.2"/><circle cx="16" cy="16" r="1.2"/>'),
   moto: svg('<circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16l4-6h4l4 6M13 10l-1-3h-2"/>'),
-  gear: svg('<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>'),
+  sun: svg('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>'),
+  moon: svg('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'),
+  expand: svg('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'),
+  shrink: svg('<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>'),
+  gear: svg('<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/>'),
   x: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
   clock: svg('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'),
   cam: svg('<rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/>'),
@@ -298,8 +302,17 @@ function initMap() {
       icon: L.divIcon({ className: "nm nm-zone", html: esc(ZBY[p[0]].name), iconSize: [120, 16] }) }).addTo(map);
   });
   map.on("click", function (e) { pick(e.latlng.lat, e.latlng.lng); });
+  var FullCtl = L.Control.extend({ options: { position: "topright" }, onAdd: function () {
+    var b = L.DomUtil.create("button", "fullbtn"); b.type = "button"; b.setAttribute("data-act", "mapfull"); b.innerHTML = IC.expand;
+    L.DomEvent.disableClickPropagation(b); return b; } });
+  map.addControl(new FullCtl());
   map.fitBounds([[41.868, 12.44], [41.925, 12.53]]);
   gatesShow();
+}
+function toggleFull() {
+  var on = document.body.classList.toggle("mapfull");
+  var b = document.querySelector(".fullbtn"); if (b) { b.innerHTML = on ? IC.shrink : IC.expand; b.setAttribute("aria-label", on ? T("close") : "Map"); }
+  setTimeout(function () { map.invalidateSize(); }, 60);
 }
 function pick(lat, lng, name) {
   state.sel = { lat: lat, lng: lng, name: name || null };
@@ -406,6 +419,7 @@ function render() {
   var nClosed = rows.filter(function (r) { return r.v === "closed"; }).length;
   var h = '<header class="top"><div class="brand"><span class="logo">ZTL Check</span><span class="tagl">' + esc(T("tag")) + "</span></div>" +
     '<div class="tb"><button class="citybtn" data-act="citysheet" aria-label="' + esc(T("cityQ")) + ': Roma">' + IC.pin + "Roma</button>" +
+    '<button class="ib" data-act="looktoggle" aria-label="' + esc(T("lookQ")) + ': ' + esc(state.look === "a" ? T("lookB") : T("lookA")) + '">' + (state.look === "a" ? IC.moon : IC.sun) + "</button>" +
     '<button class="ib" data-act="settings" aria-label="' + esc(T("settings")) + '">' + IC.gear + "</button></div></header>" +
     '<button class="carchip" data-act="car"><span class="cic">' + IC[c.type] + "</span><span><b>" + esc(T("myCar")) + "</b><small>" + esc(carLabel()) + '</small></span><em>' + esc(T("change")) + "</em></button>" +
     '<div class="chips"><button class="chip' + (state.gps ? " on" : "") + '" data-act="gps" aria-pressed="' + !!state.gps + '">' + IC.nav + esc(T("drive")) + '</button>' +
@@ -590,6 +604,8 @@ document.addEventListener("click", function (e) {
   else if (a === "preset") setPreset(v);
   else if (a === "lang") state.lang = v;
   else if (a === "look") state.look = v;
+  else if (a === "looktoggle") state.look = state.look === "a" ? "b" : "a";
+  else if (a === "mapfull") { toggleFull(); return; }
   else if (a === "ctype") { c.type = v; if (v === "moto" && (c.fuel === "lpg" || c.fuel === "hybrid")) c.fuel = "petrol"; }
   else if (a === "fuel") c.fuel = v;
   else if (a === "euro") c.euro = +v;
