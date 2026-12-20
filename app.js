@@ -5,35 +5,35 @@
 
 // ---------- extra texts: banner, road alerts, parking ----------
 var EXTRA = {
-  en: { night: "night", bounds: "Zone borders and camera gates: official open data of Roma Servizi per la Mobilità (CC BY).", subA: "Fine: from 83 €", subB: "Alerts: 2 € a month", soon: "Coming soon", subShow: "Preview the subscription banner",
+  en: { youHere: "You are here", locate: "Show where I am", freeHere: "Nothing restricted here for your vehicle.", outside: "Outside the city zones.", night: "night", bounds: "Zone borders and camera gates: official open data of Roma Servizi per la Mobilità (CC BY).", subA: "Fine: from 83 €", subB: "Alerts: 2 € a month", soon: "Coming soon", subShow: "Preview the subscription banner",
     drive: "Alerts on the road", demo: "Test drive", gpsNo: "Location is off. Allow location for this site in your browser settings, or try the test drive.",
     alarmNo: "{z} ahead in {d} m. Closed for you: do not enter.", alarmOk: "{z} ahead in {d} m. Open for you now.", alarmPermit: "{z} ahead in {d} m. Open with your permit.", alarmIn: "You are inside {z}. It is closed for you.",
     parkT: "Park outside the zone", parkLine: "Nearest edge of {z}: {d} m, about {m} min on foot.", parkHint: "Leave the car just outside and walk in. Check the parking signs." },
-  it: { night: "notte", bounds: "Confini delle zone e varchi: open data ufficiali di Roma Servizi per la Mobilità (CC BY).", subA: "Multa: da 83 €", subB: "Avvisi: 2 € al mese", soon: "In arrivo", subShow: "Anteprima del banner abbonamento",
+  it: { youHere: "Sei qui", locate: "Mostra dove sono", freeHere: "Qui nessun divieto per il tuo veicolo.", outside: "Fuori dalle zone della città.", night: "notte", bounds: "Confini delle zone e varchi: open data ufficiali di Roma Servizi per la Mobilità (CC BY).", subA: "Multa: da 83 €", subB: "Avvisi: 2 € al mese", soon: "In arrivo", subShow: "Anteprima del banner abbonamento",
     drive: "Avvisi in viaggio", demo: "Giro di prova", gpsNo: "La posizione è disattivata. Consenti la posizione a questo sito nelle impostazioni del browser, oppure prova il giro di prova.",
     alarmNo: "{z} tra {d} m. Chiusa per te: non entrare.", alarmOk: "{z} tra {d} m. Ora è aperta per te.", alarmPermit: "{z} tra {d} m. Aperta con il tuo permesso.", alarmIn: "Sei dentro {z}. Per te è chiusa.",
     parkT: "Parcheggia fuori", parkLine: "Il confine più vicino di {z}: {d} m, circa {m} min a piedi.", parkHint: "Lascia l'auto appena fuori e prosegui a piedi. Controlla i cartelli di sosta." },
-  ru: { night: "ночь", bounds: "Границы зон и камеры: официальные открытые данные Roma Servizi per la Mobilità (CC BY).", subA: "Штраф: от 83 €", subB: "Предупреждения: 2 € в месяц", soon: "Скоро", subShow: "Показать баннер подписки",
+  ru: { youHere: "Ты здесь", locate: "Показать, где я", freeHere: "Здесь для твоей машины ограничений нет.", outside: "Вне городских зон.", night: "ночь", bounds: "Границы зон и камеры: официальные открытые данные Roma Servizi per la Mobilità (CC BY).", subA: "Штраф: от 83 €", subB: "Предупреждения: 2 € в месяц", soon: "Скоро", subShow: "Показать баннер подписки",
     drive: "Предупреждать в пути", demo: "Пробная поездка", gpsNo: "Геолокация выключена. Разреши доступ к местоположению для этого сайта в настройках браузера или попробуй тестовую поездку.",
     alarmNo: "Впереди {z}, {d} м. Тебе закрыто: не въезжай.", alarmOk: "Впереди {z}, {d} м. Сейчас тебе открыто.", alarmPermit: "Впереди {z}, {d} м. Открыто по твоему пропуску.", alarmIn: "Ты внутри зоны {z}. Она для тебя закрыта.",
     parkT: "Оставь машину снаружи", parkLine: "Ближайшая граница зоны {z}: {d} м, примерно {m} мин пешком.", parkHint: "Встань сразу за границей и дойди пешком. Смотри на знаки парковки." },
-  uk: { night: "ніч", bounds: "Межі зон і камери: офіційні відкриті дані Roma Servizi per la Mobilità (CC BY).", subA: "Штраф: від 83 €", subB: "Попередження: 2 € на місяць", soon: "Незабаром", subShow: "Показати банер підписки",
+  uk: { youHere: "Ти тут", locate: "Показати, де я", freeHere: "Тут для твого авто обмежень немає.", outside: "Поза міськими зонами.", night: "ніч", bounds: "Межі зон і камери: офіційні відкриті дані Roma Servizi per la Mobilità (CC BY).", subA: "Штраф: від 83 €", subB: "Попередження: 2 € на місяць", soon: "Незабаром", subShow: "Показати банер підписки",
     drive: "Попереджати в дорозі", demo: "Пробна поїздка", gpsNo: "Геолокацію вимкнено. Дозволь доступ до місцезнаходження для цього сайту в налаштуваннях браузера або спробуй тестову поїздку.",
     alarmNo: "Попереду {z}, {d} м. Тобі закрито: не в'їжджай.", alarmOk: "Попереду {z}, {d} м. Зараз тобі відкрито.", alarmPermit: "Попереду {z}, {d} м. Відкрито за твоєю перепусткою.", alarmIn: "Ти всередині зони {z}. Вона для тебе закрита.",
     parkT: "Залиш машину зовні", parkLine: "Найближча межа зони {z}: {d} м, приблизно {m} хв пішки.", parkHint: "Стань одразу за межею і дійди пішки. Дивись на знаки паркування." },
-  es: { night: "noche", bounds: "Límites de las zonas y cámaras: datos abiertos oficiales de Roma Servizi per la Mobilità (CC BY).", subA: "Multa: desde 83 €", subB: "Avisos: 2 € al mes", soon: "Próximamente", subShow: "Ver el banner de suscripción",
+  es: { youHere: "Estás aquí", locate: "Mostrar dónde estoy", freeHere: "Aquí no hay restricciones para tu vehículo.", outside: "Fuera de las zonas de la ciudad.", night: "noche", bounds: "Límites de las zonas y cámaras: datos abiertos oficiales de Roma Servizi per la Mobilità (CC BY).", subA: "Multa: desde 83 €", subB: "Avisos: 2 € al mes", soon: "Próximamente", subShow: "Ver el banner de suscripción",
     drive: "Avisos en ruta", demo: "Viaje de prueba", gpsNo: "La ubicación está desactivada. Permite la ubicación para este sitio en los ajustes del navegador o prueba el recorrido de prueba.",
     alarmNo: "{z} a {d} m. Cerrada para ti: no entres.", alarmOk: "{z} a {d} m. Ahora está abierta para ti.", alarmPermit: "{z} a {d} m. Abierta con tu permiso.", alarmIn: "Estás dentro de {z}. Está cerrada para ti.",
     parkT: "Aparca fuera", parkLine: "Borde más cercano de {z}: {d} m, unos {m} min a pie.", parkHint: "Deja el coche justo fuera y entra a pie. Mira las señales de aparcamiento." },
-  fr: { night: "nuit", bounds: "Limites des zones et caméras : données ouvertes officielles de Roma Servizi per la Mobilità (CC BY).", subA: "Amende : dès 83 €", subB: "Alertes : 2 € par mois", soon: "Bientôt", subShow: "Aperçu de la bannière d'abonnement",
+  fr: { youHere: "Vous êtes ici", locate: "Afficher ma position", freeHere: "Aucune restriction ici pour votre véhicule.", outside: "Hors des zones de la ville.", night: "nuit", bounds: "Limites des zones et caméras : données ouvertes officielles de Roma Servizi per la Mobilità (CC BY).", subA: "Amende : dès 83 €", subB: "Alertes : 2 € par mois", soon: "Bientôt", subShow: "Aperçu de la bannière d'abonnement",
     drive: "Alertes en route", demo: "Trajet d'essai", gpsNo: "La localisation est désactivée. Autorisez-la pour ce site dans les réglages du navigateur, ou essayez le trajet d’essai.",
     alarmNo: "{z} dans {d} m. Fermée pour vous : n'entrez pas.", alarmOk: "{z} dans {d} m. Ouverte pour vous maintenant.", alarmPermit: "{z} dans {d} m. Ouverte avec votre permis.", alarmIn: "Vous êtes dans {z}. Elle est fermée pour vous.",
     parkT: "Garez-vous à l'extérieur", parkLine: "Limite la plus proche de {z} : {d} m, environ {m} min à pied.", parkHint: "Laissez la voiture juste à l'extérieur et continuez à pied. Vérifiez les panneaux de stationnement." },
-  de: { night: "Nacht", bounds: "Zonengrenzen und Kameras: offizielle Open Data von Roma Servizi per la Mobilità (CC BY).", subA: "Bußgeld: ab 83 €", subB: "Warnungen: 2 € im Monat", soon: "Demnächst", subShow: "Abo-Banner anzeigen",
+  de: { youHere: "Sie sind hier", locate: "Meinen Standort zeigen", freeHere: "Hier keine Einschränkung für Ihr Fahrzeug.", outside: "Außerhalb der Stadtzonen.", night: "Nacht", bounds: "Zonengrenzen und Kameras: offizielle Open Data von Roma Servizi per la Mobilità (CC BY).", subA: "Bußgeld: ab 83 €", subB: "Warnungen: 2 € im Monat", soon: "Demnächst", subShow: "Abo-Banner anzeigen",
     drive: "Warnungen unterwegs", demo: "Testfahrt", gpsNo: "Standort ist aus. Erlauben Sie den Standort für diese Seite in den Browser-Einstellungen oder testen Sie die Probefahrt.",
     alarmNo: "{z} in {d} m. Für Sie gesperrt: nicht einfahren.", alarmOk: "{z} in {d} m. Jetzt für Sie offen.", alarmPermit: "{z} in {d} m. Offen mit Ihrer Genehmigung.", alarmIn: "Sie sind in {z}. Die Zone ist für Sie gesperrt.",
     parkT: "Draußen parken", parkLine: "Nächster Rand von {z}: {d} m, etwa {m} Min. zu Fuß.", parkHint: "Parken Sie knapp außerhalb und gehen Sie zu Fuß weiter. Achten Sie auf die Parkschilder." },
-  zh: { night: "夜间", bounds: "区域边界和摄像头：罗马交通服务公司（Roma Servizi per la Mobilità）官方开放数据（CC BY）。", subA: "罚款：83 欧元起", subB: "提醒：每月 2 欧元", soon: "即将推出", subShow: "预览订阅横幅",
+  zh: { youHere: "你在这里", locate: "显示我的位置", freeHere: "此处对你的车辆没有限制。", outside: "不在城市限行区内。", night: "夜间", bounds: "区域边界和摄像头：罗马交通服务公司（Roma Servizi per la Mobilità）官方开放数据（CC BY）。", subA: "罚款：83 欧元起", subB: "提醒：每月 2 欧元", soon: "即将推出", subShow: "预览订阅横幅",
     drive: "行驶中提醒", demo: "模拟行驶", gpsNo: "定位已关闭。请在浏览器设置中允许本网站使用位置，或试试模拟驾驶。",
     alarmNo: "前方 {d} 米是 {z}。对你关闭：不要进入。", alarmOk: "前方 {d} 米是 {z}。现在对你开放。", alarmPermit: "前方 {d} 米是 {z}。凭你的通行证可进入。", alarmIn: "你在 {z} 内。该区域对你关闭。",
     parkT: "停在区外", parkLine: "{z} 最近的边界：{d} 米，步行约 {m} 分钟。", parkHint: "把车停在边界外，步行进入。请注意停车标志。" }
@@ -243,6 +243,7 @@ var IC = {
   moon: svg('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'),
   expand: svg('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'),
   shrink: svg('<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>'),
+  target: svg('<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>'),
   gear: svg('<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/>'),
   x: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
   clock: svg('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'),
@@ -293,7 +294,7 @@ function initMap() {
   ZONES.forEach(function (z) {
     layers[z.id].on("click", function (e) {
       L.DomEvent.stopPropagation(e);
-      if (z.env) pick(e.latlng.lat, e.latlng.lng); else { state.sel = { zone: z.id }; render(); }
+      pick(e.latlng.lat, e.latlng.lng);
     });
   });
   // street and district names now come from the map tiles
@@ -306,8 +307,39 @@ function initMap() {
     var b = L.DomUtil.create("button", "fullbtn"); b.type = "button"; b.setAttribute("data-act", "mapfull"); b.innerHTML = IC.expand;
     L.DomEvent.disableClickPropagation(b); return b; } });
   map.addControl(new FullCtl());
+  var LocCtl = L.Control.extend({ options: { position: "topright" }, onAdd: function () {
+    var b = L.DomUtil.create("button", "fullbtn locbtn"); b.type = "button"; b.setAttribute("data-act", "locate"); b.innerHTML = IC.target;
+    L.DomEvent.disableClickPropagation(b); return b; } });
+  map.addControl(new LocCtl());
   map.fitBounds([[41.868, 12.44], [41.925, 12.53]]);
   gatesShow();
+}
+// one tap on the map: a small card right at the point with what applies there
+var tapPop = null;
+function showPop(lat, lng, title) {
+  var t = current(), zs = zonesAt(lat, lng), rows = zs.map(function (z) {
+    var v = verdict(z, t), line = statusLine(z, t);
+    return '<p class="pp-r">' + badge(v) + "<span><b>" + esc(z.name) + "</b><small>" + esc(stWord(v)) + (line ? " · " + esc(line) : "") + "</small></span></p>";
+  }).join("");
+  var anyClosed = zs.some(function (z) { return verdict(z, t) === "closed"; });
+  var html = '<div class="pp"><p class="pp-t">' + esc(title || T("spot")) + "</p>" + (rows || '<p class="pp-n">' + esc(T("outside")) + "</p>") +
+    (!anyClosed && zs.length ? '<p class="pp-n ok">' + esc(T("freeHere")) + "</p>" : "") +
+    (anyClosed && parkPt ? '<p class="pp-n">' + IC.park + " " + esc(T("parkLine", { z: parkPt.z.name, d: Math.round(parkPt.d / 10) * 10, m: Math.max(1, Math.round(parkPt.d / 80)) })) + "</p>" : "") + "</div>";
+  if (tapPop) map.closePopup(tapPop);
+  tapPop = L.popup({ closeButton: true, autoPanPadding: [16, 16], maxWidth: 270, className: "ztlpop" }).setLatLng([lat, lng]).setContent(html).openOn(map);
+}
+var meDot = null;
+function locateMe() {
+  if (!navigator.geolocation) { gpsMsg = true; render(); return; }
+  var b = document.querySelector(".locbtn"); if (b) b.classList.add("busy");
+  navigator.geolocation.getCurrentPosition(function (p) {
+    if (b) b.classList.remove("busy");
+    var ll = [p.coords.latitude, p.coords.longitude];
+    if (!meDot) meDot = L.marker(ll, { interactive: false, keyboard: false, zIndexOffset: 900, icon: L.divIcon({ className: "medot", html: "<i></i>", iconSize: [22, 22] }) }).addTo(map);
+    else meDot.setLatLng(ll);
+    map.setView(ll, Math.max(map.getZoom(), 15));
+    pick(ll[0], ll[1], T("youHere"));
+  }, function () { if (b) b.classList.remove("busy"); gpsMsg = true; render(); }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 10000 });
 }
 function toggleFull() {
   var on = document.body.classList.toggle("mapfull");
@@ -317,6 +349,7 @@ function toggleFull() {
 function pick(lat, lng, name) {
   state.sel = { lat: lat, lng: lng, name: name || null };
   render();
+  showPop(lat, lng, name);
 }
 function paintMap(t) {
   var col = { open: css("--ok"), closed: css("--no"), permit: css("--permit"), warn: css("--warn") };
@@ -606,6 +639,7 @@ document.addEventListener("click", function (e) {
   else if (a === "look") state.look = v;
   else if (a === "looktoggle") state.look = state.look === "a" ? "b" : "a";
   else if (a === "mapfull") { toggleFull(); return; }
+  else if (a === "locate") { locateMe(); return; }
   else if (a === "ctype") { c.type = v; if (v === "moto" && (c.fuel === "lpg" || c.fuel === "hybrid")) c.fuel = "petrol"; }
   else if (a === "fuel") c.fuel = v;
   else if (a === "euro") c.euro = +v;

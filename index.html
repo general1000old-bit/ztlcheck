@@ -101,6 +101,16 @@ body.mapfull #map{flex:1 1 auto;height:100%;min-height:0}
 .fullbtn{width:44px;height:44px;border:0;border-radius:14px;background:var(--card);color:var(--ink);display:grid;place-items:center;box-shadow:0 2px 8px rgba(30,25,70,.2);cursor:pointer}
 .fullbtn svg{width:22px;height:22px}
 .tb .ib svg{width:20px;height:20px}
+.locbtn{margin-top:8px!important}.locbtn.busy svg{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.medot i{display:block;width:16px;height:16px;margin:3px;border-radius:50%;background:#2F7BF6;border:3px solid #fff;box-shadow:0 0 0 0 rgba(47,123,246,.5);animation:mepulse 2s infinite}
+@keyframes mepulse{70%{box-shadow:0 0 0 14px rgba(47,123,246,0)}100%{box-shadow:0 0 0 0 rgba(47,123,246,0)}}
+.ztlpop .leaflet-popup-content-wrapper{background:var(--card);color:var(--ink);border-radius:16px;box-shadow:0 8px 24px rgba(30,25,70,.25)}
+.ztlpop .leaflet-popup-tip{background:var(--card)}
+.ztlpop .leaflet-popup-content{margin:12px 14px;font:500 13px/1.35 var(--body)}
+.pp p{margin:0}.pp-t{font:700 14px var(--disp);margin-bottom:6px!important}
+.pp-r{display:flex;gap:8px;align-items:center;padding:4px 0}.pp-r span{display:flex;flex-direction:column}.pp-r small{color:var(--muted)}
+.pp-r .bd{width:28px;height:28px;border-radius:9px}.pp-r .bd svg{width:16px;height:16px}
+.pp-n{color:var(--muted);margin-top:6px!important;display:flex;gap:6px;align-items:flex-start}.pp-n.ok{color:var(--ok);font-weight:700}.pp-n svg{width:16px;height:16px;flex:none}
 /* map */
 .tiles{filter:saturate(.55) brightness(1.04) contrast(.92)}
 :root[data-look="b"] .tiles{filter:invert(1) hue-rotate(200deg) saturate(.35) brightness(.85) contrast(.9)}
